@@ -1,0 +1,16 @@
+{
+  "name": "AMAQ ONE",
+  "short_name": "amaq one",
+  "description": "Site paperwork in one place: PO books, attendance, time cards, manpower, site camera, snags and more.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#000000",
+  "theme_color": "#0D1530",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
