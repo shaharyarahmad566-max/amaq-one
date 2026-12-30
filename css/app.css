@@ -239,3 +239,35 @@ textarea.inp { resize: vertical; line-height: 1.4; }
 .note { font-size: 13px; color: var(--t2); background: color-mix(in srgb, var(--acc) 8%, transparent); border-radius: 14px; padding: 10px 12px; margin-top: 12px; }
 @media (min-width: 700px) { .sbody { padding-left: max(16px, calc(50% - 330px)); padding-right: max(16px, calc(50% - 330px)); } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+
+/* Classic design (Android 2.36 Glass.DESIGN_CLASSIC): the midnight-blue glass look, the default.
+   Light: pale sky-blue glass. Dark: deep navy with cyan, blue and violet light. */
+:root[data-design=classic] {
+  --bg1: #DCE8FF; --bg2: #EEF3FC; --bg3: #F7F9FD;
+  --glow1: rgba(103, 232, 249, .33); --glow2: rgba(165, 180, 252, .20); --glow3: rgba(147, 197, 253, .27);
+  --card: rgba(255, 255, 255, .9); --card2: rgba(255, 255, 255, .7); --border: #fff;
+  --surface: #fff; --sheet: rgba(255, 255, 255, .98); --divider: rgba(11, 20, 48, .1);
+  --t1: #0B1430; --t2: #3F4B69; --t3: #77839F; --on-acc: #fff; --track: rgba(11, 20, 48, .09);
+  --acc-home: #0891B2; --acc-att: #0F9488; --acc-po: #2563EB; --acc-rec: #D97706; --acc-tc: #7C3AED; --acc-mp: #DB2777;
+  --shadow: 0 8px 26px rgba(30, 64, 175, .09), 0 1px 2px rgba(11, 20, 48, .05);
+}
+:root[data-design=classic][data-mode=dark] {
+  --bg1: #0B1638; --bg2: #081232; --bg3: #040A1F;
+  --glow1: rgba(34, 211, 238, .33); --glow2: rgba(99, 102, 241, .20); --glow3: rgba(59, 130, 246, .40);
+  --card: rgba(255, 255, 255, .15); --card2: rgba(255, 255, 255, .07); --border: rgba(255, 255, 255, .2);
+  --surface: #0F1A3D; --sheet: rgba(19, 32, 73, .97); --divider: rgba(255, 255, 255, .12);
+  --t1: #F4F7FF; --t2: rgba(214, 222, 245, .8); --t3: rgba(180, 192, 224, .6); --on-acc: #061024; --track: rgba(255, 255, 255, .12);
+  --acc-home: #22D3EE; --acc-att: #2DD4BF; --acc-po: #60A5FA; --acc-rec: #FBBF24; --acc-tc: #A78BFA; --acc-mp: #F472B6;
+  --shadow: none;
+}
+:root[data-design=classic] body,
+:root[data-design=classic] .screen:not(.bare) {
+  background:
+    radial-gradient(circle at 90% 6%, var(--glow1), transparent 42%),
+    radial-gradient(circle at 5% 32%, var(--glow3), transparent 48%),
+    radial-gradient(circle at 80% 82%, var(--glow2), transparent 50%),
+    linear-gradient(180deg, var(--bg1), var(--bg2) 45%, var(--bg3));
+}
+:root[data-design=classic] .st { background: linear-gradient(180deg, color-mix(in srgb, var(--bg1) 92%, transparent), rgba(0,0,0,0)); }
+:root[data-design=classic] .card, :root[data-design=classic] .row-card { -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+:root[data-design=classic][data-mode=dark] .hero { background: linear-gradient(135deg, #16307A, #1D3FA8 55%, #0E7490); border: 1px solid rgba(255,255,255,.18); }
