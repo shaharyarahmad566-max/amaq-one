@@ -1,6 +1,6 @@
 /* AMAQ ONE web: keeps every file of the app on the phone so it opens without internet. */
 'use strict';
-const CACHE = 'amaq-one-61040eb345';
+const CACHE = 'amaq-one-16af4f715a';
 const FILES = [
   "./",
   "css/app.css",
